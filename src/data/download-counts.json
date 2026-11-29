@@ -1,21 +1,21 @@
 {
-  "generated_at": "2026-11-28T01:02:08.656Z",
-  "total_downloads": 7142,
+  "generated_at": "2026-11-29T01:02:49.123Z",
+  "total_downloads": 7195,
   "plugins": [
     {
       "title": "Grex Ballada",
       "pack": "Free Pack",
-      "downloads": 2800
+      "downloads": 2810
     },
     {
       "title": "Domina",
       "pack": "Free Pack",
-      "downloads": 2029
+      "downloads": 2033
     },
     {
       "title": "Fanan Asio Driver",
       "pack": "Fanan Asio Driver",
-      "downloads": 304
+      "downloads": 305
     },
     {
       "title": "Saxophia gen3",
@@ -23,39 +23,39 @@
       "downloads": 186
     },
     {
-      "title": "Blue Lue",
+      "title": "Kitton 3",
       "pack": "Free Pack",
-      "downloads": 130
+      "downloads": 132
     },
     {
-      "title": "Kitton 3",
+      "title": "Blue Lue",
       "pack": "Free Pack",
       "downloads": 130
     },
     {
       "title": "Villain",
       "pack": "Free Pack",
-      "downloads": 116
+      "downloads": 117
     },
     {
       "title": "Solina2k",
       "pack": "Free Pack",
-      "downloads": 111
+      "downloads": 113
     },
     {
       "title": "Gala SE ​",
       "pack": "Free Pack",
-      "downloads": 92
+      "downloads": 94
     },
     {
       "title": "Bella",
       "pack": "Free Pack",
-      "downloads": 82
+      "downloads": 83
     },
     {
       "title": "Betelgeuse",
       "pack": "Mad MIDI Machines",
-      "downloads": 77
+      "downloads": 79
     },
     {
       "title": "Tropicana Fun",
@@ -63,24 +63,24 @@
       "downloads": 77
     },
     {
+      "title": "ScandiClavia 2",
+      "pack": "Free Pack",
+      "downloads": 70
+    },
+    {
+      "title": "Grex",
+      "pack": "Grex",
+      "downloads": 69
+    },
+    {
       "title": "RandRobin",
       "pack": "Free Pack",
       "downloads": 69
     },
     {
-      "title": "ScandiClavia 2",
-      "pack": "Free Pack",
-      "downloads": 67
-    },
-    {
       "title": "Quentin",
       "pack": "Free Pack",
-      "downloads": 65
-    },
-    {
-      "title": "Grex",
-      "pack": "Grex",
-      "downloads": 64
+      "downloads": 66
     },
     {
       "title": "Spacelifter 4",
@@ -90,7 +90,7 @@
     {
       "title": "Midmid",
       "pack": "Free Pack",
-      "downloads": 60
+      "downloads": 62
     },
     {
       "title": "Monica 3",
@@ -110,15 +110,15 @@
     {
       "title": "Bonnie",
       "pack": "Free Pack",
-      "downloads": 44
-    },
-    {
-      "title": "Djup",
-      "pack": "Free Pack",
-      "downloads": 44
+      "downloads": 49
     },
     {
       "title": "Rebellion",
+      "pack": "Free Pack",
+      "downloads": 45
+    },
+    {
+      "title": "Djup",
       "pack": "Free Pack",
       "downloads": 44
     },
@@ -140,7 +140,7 @@
     {
       "title": "Callisto",
       "pack": "Max! Pack",
-      "downloads": 26
+      "downloads": 27
     },
     {
       "title": "Bjorn",
@@ -150,12 +150,17 @@
     {
       "title": "Colosseum",
       "pack": "Colosseum",
-      "downloads": 19
+      "downloads": 20
     },
     {
       "title": "AnyText",
       "pack": "Free Pack",
       "downloads": 18
+    },
+    {
+      "title": "Sultana 2",
+      "pack": "Max! Pack",
+      "downloads": 10
     },
     {
       "title": "Colosseum VSTi",
@@ -168,11 +173,6 @@
       "downloads": 9
     },
     {
-      "title": "Sultana 2",
-      "pack": "Max! Pack",
-      "downloads": 9
-    },
-    {
       "title": "Ziggy",
       "pack": "Max! Pack",
       "downloads": 9
@@ -180,11 +180,16 @@
     {
       "title": "Rythmos",
       "pack": "Max! Pack",
-      "downloads": 7
+      "downloads": 8
     },
     {
       "title": "Sampler Arena",
       "pack": "Sampler Arena",
+      "downloads": 8
+    },
+    {
+      "title": "Randomidi",
+      "pack": "Max! Pack",
       "downloads": 7
     },
     {
@@ -213,7 +218,7 @@
       "downloads": 5
     },
     {
-      "title": "Randomidi",
+      "title": "Kitton Stylist",
       "pack": "Max! Pack",
       "downloads": 5
     },
@@ -233,8 +238,13 @@
       "downloads": 4
     },
     {
-      "title": "Kitton Stylist",
+      "title": "Midimotor",
       "pack": "Max! Pack",
+      "downloads": 4
+    },
+    {
+      "title": "OnStage",
+      "pack": "OnStage",
       "downloads": 4
     },
     {
@@ -248,13 +258,8 @@
       "downloads": 4
     },
     {
-      "title": "Midimotor",
+      "title": "Midiverus",
       "pack": "Max! Pack",
-      "downloads": 3
-    },
-    {
-      "title": "OnStage",
-      "pack": "OnStage",
       "downloads": 3
     },
     {
@@ -279,11 +284,6 @@
     },
     {
       "title": "Brunetta",
-      "pack": "Max! Pack",
-      "downloads": 2
-    },
-    {
-      "title": "Midiverus",
       "pack": "Max! Pack",
       "downloads": 2
     },
