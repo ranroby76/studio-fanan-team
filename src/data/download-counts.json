@@ -1,65 +1,70 @@
 {
-  "generated_at": "2026-12-03T01:04:17.070Z",
-  "total_downloads": 7311,
+  "generated_at": "2026-12-04T01:02:26.960Z",
+  "total_downloads": 7389,
   "plugins": [
     {
       "title": "Grex Ballada",
       "pack": "Free Pack",
-      "downloads": 2840
+      "downloads": 2844
     },
     {
       "title": "Domina",
       "pack": "Free Pack",
-      "downloads": 2040
+      "downloads": 2042
     },
     {
       "title": "Fanan Asio Driver",
       "pack": "Fanan Asio Driver",
-      "downloads": 313
+      "downloads": 314
     },
     {
       "title": "Saxophia gen3",
       "pack": "Free Pack",
-      "downloads": 191
+      "downloads": 192
     },
     {
       "title": "Blue Lue",
       "pack": "Free Pack",
-      "downloads": 140
+      "downloads": 141
     },
     {
       "title": "Kitton 3",
       "pack": "Free Pack",
-      "downloads": 136
+      "downloads": 138
     },
     {
       "title": "Villain",
       "pack": "Free Pack",
-      "downloads": 121
+      "downloads": 122
     },
     {
       "title": "Solina2k",
       "pack": "Free Pack",
-      "downloads": 119
+      "downloads": 120
     },
     {
       "title": "Gala SE ​",
       "pack": "Free Pack",
-      "downloads": 96
+      "downloads": 97
     },
     {
       "title": "Betelgeuse",
       "pack": "Mad MIDI Machines",
-      "downloads": 92
+      "downloads": 93
     },
     {
       "title": "Bella",
       "pack": "Free Pack",
-      "downloads": 83
+      "downloads": 85
     },
     {
       "title": "Tropicana Fun",
       "pack": "Free Pack",
+      "downloads": 78
+    },
+    {
+      "title": "Grex",
+      "pack": "Grex",
       "downloads": 77
     },
     {
@@ -68,24 +73,19 @@
       "downloads": 74
     },
     {
-      "title": "Grex",
-      "pack": "Grex",
-      "downloads": 73
-    },
-    {
       "title": "RandRobin",
       "pack": "Free Pack",
-      "downloads": 69
+      "downloads": 71
     },
     {
       "title": "Quentin",
       "pack": "Free Pack",
-      "downloads": 67
+      "downloads": 68
     },
     {
       "title": "Spacelifter 4",
       "pack": "Free Pack",
-      "downloads": 64
+      "downloads": 66
     },
     {
       "title": "Midmid",
@@ -95,32 +95,32 @@
     {
       "title": "Monica 3",
       "pack": "Free Pack",
-      "downloads": 58
+      "downloads": 61
     },
     {
       "title": "999 gen2",
       "pack": "Free Pack",
-      "downloads": 56
+      "downloads": 57
     },
     {
       "title": "Mini Ringo",
       "pack": "Free Pack",
-      "downloads": 54
+      "downloads": 55
     },
     {
       "title": "Bonnie",
       "pack": "Free Pack",
-      "downloads": 49
+      "downloads": 51
     },
     {
       "title": "Djup",
       "pack": "Free Pack",
-      "downloads": 45
+      "downloads": 46
     },
     {
       "title": "Rebellion",
       "pack": "Free Pack",
-      "downloads": 45
+      "downloads": 46
     },
     {
       "title": "Tomahawk Sampler Library",
@@ -130,7 +130,12 @@
     {
       "title": "Callisto",
       "pack": "Max! Pack",
-      "downloads": 33
+      "downloads": 34
+    },
+    {
+      "title": "Zodiak",
+      "pack": "Free Pack",
+      "downloads": 32
     },
     {
       "title": "Ymer",
@@ -150,7 +155,7 @@
     {
       "title": "Colosseum",
       "pack": "Colosseum",
-      "downloads": 21
+      "downloads": 22
     },
     {
       "title": "AnyText",
@@ -160,10 +165,15 @@
     {
       "title": "Sultana 2",
       "pack": "Max! Pack",
-      "downloads": 11
+      "downloads": 12
     },
     {
       "title": "Ziggy",
+      "pack": "Max! Pack",
+      "downloads": 11
+    },
+    {
+      "title": "Rythmos",
       "pack": "Max! Pack",
       "downloads": 10
     },
@@ -178,29 +188,24 @@
       "downloads": 9
     },
     {
-      "title": "Rythmos",
-      "pack": "Max! Pack",
+      "title": "Sampler Arena",
+      "pack": "Sampler Arena",
       "downloads": 9
     },
     {
-      "title": "Sampler Arena",
-      "pack": "Sampler Arena",
+      "title": "Playlisted 2",
+      "pack": "Mad MIDI Machines",
       "downloads": 8
+    },
+    {
+      "title": "Arpomaniac",
+      "pack": "Max! Pack",
+      "downloads": 7
     },
     {
       "title": "Randomidi",
       "pack": "Max! Pack",
       "downloads": 7
-    },
-    {
-      "title": "Arpomaniac",
-      "pack": "Max! Pack",
-      "downloads": 6
-    },
-    {
-      "title": "Playlisted 2",
-      "pack": "Mad MIDI Machines",
-      "downloads": 6
     },
     {
       "title": "Sonify (Linux)",
@@ -238,6 +243,11 @@
       "downloads": 5
     },
     {
+      "title": "Yogi",
+      "pack": "Max! Pack",
+      "downloads": 5
+    },
+    {
       "title": "Gala XL",
       "pack": "Max! Pack",
       "downloads": 4
@@ -253,7 +263,7 @@
       "downloads": 4
     },
     {
-      "title": "Yogi",
+      "title": "ScandiSoul 2",
       "pack": "Max! Pack",
       "downloads": 4
     },
@@ -264,11 +274,6 @@
     },
     {
       "title": "Midiverus",
-      "pack": "Max! Pack",
-      "downloads": 3
-    },
-    {
-      "title": "ScandiSoul 2",
       "pack": "Max! Pack",
       "downloads": 3
     },
@@ -295,11 +300,6 @@
     {
       "title": "Sonify (macOS (Intel))",
       "pack": "Sonify",
-      "downloads": 1
-    },
-    {
-      "title": "Zodiak",
-      "pack": "Free Pack",
       "downloads": 1
     },
     {
