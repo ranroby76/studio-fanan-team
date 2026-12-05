@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-04T01:02:26.960Z",
-  "total_downloads": 7389,
+  "generated_at": "2026-12-05T01:01:16.654Z",
+  "total_downloads": 7549,
   "plugins": [
     {
       "title": "Grex Ballada",
       "pack": "Free Pack",
-      "downloads": 2844
+      "downloads": 2870
     },
     {
       "title": "Domina",
       "pack": "Free Pack",
-      "downloads": 2042
+      "downloads": 2051
     },
     {
       "title": "Fanan Asio Driver",
@@ -20,107 +20,112 @@
     {
       "title": "Saxophia gen3",
       "pack": "Free Pack",
-      "downloads": 192
-    },
-    {
-      "title": "Blue Lue",
-      "pack": "Free Pack",
-      "downloads": 141
+      "downloads": 194
     },
     {
       "title": "Kitton 3",
       "pack": "Free Pack",
-      "downloads": 138
+      "downloads": 146
+    },
+    {
+      "title": "Blue Lue",
+      "pack": "Free Pack",
+      "downloads": 144
     },
     {
       "title": "Villain",
       "pack": "Free Pack",
-      "downloads": 122
+      "downloads": 124
     },
     {
       "title": "Solina2k",
       "pack": "Free Pack",
-      "downloads": 120
+      "downloads": 123
     },
     {
       "title": "Gala SE ​",
       "pack": "Free Pack",
-      "downloads": 97
+      "downloads": 100
+    },
+    {
+      "title": "Zodiak",
+      "pack": "Free Pack",
+      "downloads": 96
     },
     {
       "title": "Betelgeuse",
       "pack": "Mad MIDI Machines",
-      "downloads": 93
+      "downloads": 94
     },
     {
       "title": "Bella",
       "pack": "Free Pack",
-      "downloads": 85
+      "downloads": 88
     },
     {
       "title": "Tropicana Fun",
       "pack": "Free Pack",
-      "downloads": 78
+      "downloads": 80
     },
     {
       "title": "Grex",
       "pack": "Grex",
-      "downloads": 77
+      "downloads": 79
     },
     {
       "title": "ScandiClavia 2",
       "pack": "Free Pack",
-      "downloads": 74
+      "downloads": 76
     },
     {
       "title": "RandRobin",
       "pack": "Free Pack",
-      "downloads": 71
+      "downloads": 73
     },
     {
       "title": "Quentin",
       "pack": "Free Pack",
-      "downloads": 68
+      "downloads": 70
     },
     {
       "title": "Spacelifter 4",
       "pack": "Free Pack",
-      "downloads": 66
+      "downloads": 67
     },
     {
       "title": "Midmid",
       "pack": "Free Pack",
-      "downloads": 62
+      "downloads": 65
     },
     {
       "title": "Monica 3",
       "pack": "Free Pack",
-      "downloads": 61
+      "downloads": 63
     },
     {
       "title": "999 gen2",
       "pack": "Free Pack",
-      "downloads": 57
+      "downloads": 58
     },
     {
       "title": "Mini Ringo",
       "pack": "Free Pack",
-      "downloads": 55
+      "downloads": 57
     },
     {
       "title": "Bonnie",
       "pack": "Free Pack",
-      "downloads": 51
+      "downloads": 53
     },
     {
       "title": "Djup",
       "pack": "Free Pack",
-      "downloads": 46
+      "downloads": 47
     },
     {
       "title": "Rebellion",
       "pack": "Free Pack",
-      "downloads": 46
+      "downloads": 47
     },
     {
       "title": "Tomahawk Sampler Library",
@@ -133,34 +138,29 @@
       "downloads": 34
     },
     {
-      "title": "Zodiak",
-      "pack": "Free Pack",
-      "downloads": 32
+      "title": "Sonify (Windows)",
+      "pack": "Sonify",
+      "downloads": 34
     },
     {
       "title": "Ymer",
       "pack": "Free Pack",
-      "downloads": 31
-    },
-    {
-      "title": "Sonify (Windows)",
-      "pack": "Sonify",
-      "downloads": 30
+      "downloads": 32
     },
     {
       "title": "Bjorn",
       "pack": "Free Pack",
-      "downloads": 25
+      "downloads": 27
     },
     {
       "title": "Colosseum",
       "pack": "Colosseum",
-      "downloads": 22
+      "downloads": 23
     },
     {
       "title": "AnyText",
       "pack": "Free Pack",
-      "downloads": 18
+      "downloads": 21
     },
     {
       "title": "Sultana 2",
@@ -210,6 +210,11 @@
     {
       "title": "Sonify (Linux)",
       "pack": "Sonify",
+      "downloads": 7
+    },
+    {
+      "title": "Yogi",
+      "pack": "Max! Pack",
       "downloads": 6
     },
     {
@@ -239,11 +244,6 @@
     },
     {
       "title": "Tropicana",
-      "pack": "Max! Pack",
-      "downloads": 5
-    },
-    {
-      "title": "Yogi",
       "pack": "Max! Pack",
       "downloads": 5
     },
