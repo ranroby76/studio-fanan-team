@@ -1,21 +1,21 @@
 {
-  "generated_at": "2026-12-05T01:01:16.654Z",
-  "total_downloads": 7549,
+  "generated_at": "2026-12-06T01:02:24.479Z",
+  "total_downloads": 7614,
   "plugins": [
     {
       "title": "Grex Ballada",
       "pack": "Free Pack",
-      "downloads": 2870
+      "downloads": 2880
     },
     {
       "title": "Domina",
       "pack": "Free Pack",
-      "downloads": 2051
+      "downloads": 2057
     },
     {
       "title": "Fanan Asio Driver",
       "pack": "Fanan Asio Driver",
-      "downloads": 314
+      "downloads": 318
     },
     {
       "title": "Saxophia gen3",
@@ -33,6 +33,11 @@
       "downloads": 144
     },
     {
+      "title": "Zodiak",
+      "pack": "Free Pack",
+      "downloads": 133
+    },
+    {
       "title": "Villain",
       "pack": "Free Pack",
       "downloads": 124
@@ -45,12 +50,7 @@
     {
       "title": "Gala SE ​",
       "pack": "Free Pack",
-      "downloads": 100
-    },
-    {
-      "title": "Zodiak",
-      "pack": "Free Pack",
-      "downloads": 96
+      "downloads": 101
     },
     {
       "title": "Betelgeuse",
@@ -88,14 +88,14 @@
       "downloads": 70
     },
     {
-      "title": "Spacelifter 4",
+      "title": "Midmid",
       "pack": "Free Pack",
       "downloads": 67
     },
     {
-      "title": "Midmid",
+      "title": "Spacelifter 4",
       "pack": "Free Pack",
-      "downloads": 65
+      "downloads": 67
     },
     {
       "title": "Monica 3",
@@ -105,7 +105,7 @@
     {
       "title": "999 gen2",
       "pack": "Free Pack",
-      "downloads": 58
+      "downloads": 60
     },
     {
       "title": "Mini Ringo",
@@ -130,12 +130,12 @@
     {
       "title": "Tomahawk Sampler Library",
       "pack": "Sonify",
-      "downloads": 40
+      "downloads": 42
     },
     {
       "title": "Callisto",
       "pack": "Max! Pack",
-      "downloads": 34
+      "downloads": 35
     },
     {
       "title": "Sonify (Windows)",
