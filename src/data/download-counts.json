@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-09T01:02:47.404Z",
-  "total_downloads": 7718,
+  "generated_at": "2026-12-10T01:03:36.620Z",
+  "total_downloads": 7747,
   "plugins": [
     {
       "title": "Grex Ballada",
       "pack": "Free Pack",
-      "downloads": 2893
+      "downloads": 2904
     },
     {
       "title": "Domina",
       "pack": "Free Pack",
-      "downloads": 2066
+      "downloads": 2068
     },
     {
       "title": "Fanan Asio Driver",
@@ -20,12 +20,12 @@
     {
       "title": "Saxophia gen3",
       "pack": "Free Pack",
-      "downloads": 199
+      "downloads": 200
     },
     {
       "title": "Zodiak",
       "pack": "Free Pack",
-      "downloads": 172
+      "downloads": 179
     },
     {
       "title": "Kitton 3",
@@ -40,12 +40,12 @@
     {
       "title": "Villain",
       "pack": "Free Pack",
-      "downloads": 128
+      "downloads": 129
     },
     {
       "title": "Solina2k",
       "pack": "Free Pack",
-      "downloads": 123
+      "downloads": 127
     },
     {
       "title": "Gala SE ​",
@@ -70,7 +70,7 @@
     {
       "title": "Tropicana Fun",
       "pack": "Free Pack",
-      "downloads": 82
+      "downloads": 83
     },
     {
       "title": "ScandiClavia 2",
@@ -130,7 +130,7 @@
     {
       "title": "Tomahawk Sampler Library",
       "pack": "Sonify",
-      "downloads": 42
+      "downloads": 43
     },
     {
       "title": "Sonify (Windows)",
@@ -173,6 +173,11 @@
       "downloads": 11
     },
     {
+      "title": "Playlisted 2",
+      "pack": "Mad MIDI Machines",
+      "downloads": 10
+    },
+    {
       "title": "Rythmos",
       "pack": "Max! Pack",
       "downloads": 10
@@ -190,11 +195,6 @@
     {
       "title": "Concordia",
       "pack": "Max! Pack",
-      "downloads": 9
-    },
-    {
-      "title": "Playlisted 2",
-      "pack": "Mad MIDI Machines",
       "downloads": 9
     },
     {
