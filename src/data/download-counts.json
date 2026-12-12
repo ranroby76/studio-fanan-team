@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-11T01:02:31.726Z",
-  "total_downloads": 7771,
+  "generated_at": "2026-12-12T01:01:51.263Z",
+  "total_downloads": 7795,
   "plugins": [
     {
       "title": "Grex Ballada",
       "pack": "Free Pack",
-      "downloads": 2908
+      "downloads": 2911
     },
     {
       "title": "Domina",
       "pack": "Free Pack",
-      "downloads": 2072
+      "downloads": 2080
     },
     {
       "title": "Fanan Asio Driver",
@@ -25,12 +25,12 @@
     {
       "title": "Zodiak",
       "pack": "Free Pack",
-      "downloads": 182
+      "downloads": 186
     },
     {
       "title": "Kitton 3",
       "pack": "Free Pack",
-      "downloads": 151
+      "downloads": 152
     },
     {
       "title": "Blue Lue",
@@ -40,12 +40,12 @@
     {
       "title": "Villain",
       "pack": "Free Pack",
-      "downloads": 129
+      "downloads": 130
     },
     {
       "title": "Solina2k",
       "pack": "Free Pack",
-      "downloads": 128
+      "downloads": 129
     },
     {
       "title": "Gala SE ​",
@@ -75,7 +75,7 @@
     {
       "title": "ScandiClavia 2",
       "pack": "Free Pack",
-      "downloads": 76
+      "downloads": 77
     },
     {
       "title": "RandRobin",
@@ -83,12 +83,12 @@
       "downloads": 74
     },
     {
-      "title": "Quentin",
+      "title": "Spacelifter 4",
       "pack": "Free Pack",
-      "downloads": 70
+      "downloads": 71
     },
     {
-      "title": "Spacelifter 4",
+      "title": "Quentin",
       "pack": "Free Pack",
       "downloads": 70
     },
@@ -100,7 +100,7 @@
     {
       "title": "Monica 3",
       "pack": "Free Pack",
-      "downloads": 63
+      "downloads": 64
     },
     {
       "title": "999 gen2",
@@ -110,7 +110,7 @@
     {
       "title": "Mini Ringo",
       "pack": "Free Pack",
-      "downloads": 57
+      "downloads": 58
     },
     {
       "title": "Bonnie",
@@ -213,6 +213,16 @@
       "downloads": 7
     },
     {
+      "title": "Kitton Stylist",
+      "pack": "Max! Pack",
+      "downloads": 6
+    },
+    {
+      "title": "OnStage",
+      "pack": "OnStage",
+      "downloads": 6
+    },
+    {
       "title": "Yogi",
       "pack": "Max! Pack",
       "downloads": 6
@@ -225,16 +235,6 @@
     {
       "title": "Gala Duo",
       "pack": "Max! Pack",
-      "downloads": 5
-    },
-    {
-      "title": "Kitton Stylist",
-      "pack": "Max! Pack",
-      "downloads": 5
-    },
-    {
-      "title": "OnStage",
-      "pack": "OnStage",
       "downloads": 5
     },
     {
