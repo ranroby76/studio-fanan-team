@@ -1,21 +1,21 @@
 {
-  "generated_at": "2026-12-12T01:01:51.263Z",
-  "total_downloads": 7795,
+  "generated_at": "2026-12-13T01:02:23.382Z",
+  "total_downloads": 7823,
   "plugins": [
     {
       "title": "Grex Ballada",
       "pack": "Free Pack",
-      "downloads": 2911
+      "downloads": 2917
     },
     {
       "title": "Domina",
       "pack": "Free Pack",
-      "downloads": 2080
+      "downloads": 2083
     },
     {
       "title": "Fanan Asio Driver",
       "pack": "Fanan Asio Driver",
-      "downloads": 323
+      "downloads": 324
     },
     {
       "title": "Saxophia gen3",
@@ -25,12 +25,12 @@
     {
       "title": "Zodiak",
       "pack": "Free Pack",
-      "downloads": 186
+      "downloads": 189
     },
     {
       "title": "Kitton 3",
       "pack": "Free Pack",
-      "downloads": 152
+      "downloads": 153
     },
     {
       "title": "Blue Lue",
@@ -38,24 +38,24 @@
       "downloads": 147
     },
     {
+      "title": "Solina2k",
+      "pack": "Free Pack",
+      "downloads": 131
+    },
+    {
       "title": "Villain",
       "pack": "Free Pack",
       "downloads": 130
     },
     {
-      "title": "Solina2k",
-      "pack": "Free Pack",
-      "downloads": 129
+      "title": "Betelgeuse",
+      "pack": "Mad MIDI Machines",
+      "downloads": 104
     },
     {
       "title": "Gala SE ​",
       "pack": "Free Pack",
       "downloads": 102
-    },
-    {
-      "title": "Betelgeuse",
-      "pack": "Mad MIDI Machines",
-      "downloads": 101
     },
     {
       "title": "Bella",
@@ -65,7 +65,7 @@
     {
       "title": "Grex",
       "pack": "Grex",
-      "downloads": 84
+      "downloads": 87
     },
     {
       "title": "Tropicana Fun",
@@ -75,7 +75,7 @@
     {
       "title": "ScandiClavia 2",
       "pack": "Free Pack",
-      "downloads": 77
+      "downloads": 79
     },
     {
       "title": "RandRobin",
@@ -95,7 +95,7 @@
     {
       "title": "Midmid",
       "pack": "Free Pack",
-      "downloads": 68
+      "downloads": 69
     },
     {
       "title": "Monica 3",
@@ -115,7 +115,7 @@
     {
       "title": "Bonnie",
       "pack": "Free Pack",
-      "downloads": 53
+      "downloads": 54
     },
     {
       "title": "Djup",
@@ -155,7 +155,7 @@
     {
       "title": "Colosseum",
       "pack": "Colosseum",
-      "downloads": 23
+      "downloads": 24
     },
     {
       "title": "AnyText",
@@ -166,6 +166,11 @@
       "title": "Sultana 2",
       "pack": "Max! Pack",
       "downloads": 12
+    },
+    {
+      "title": "Sampler Arena",
+      "pack": "Sampler Arena",
+      "downloads": 11
     },
     {
       "title": "Ziggy",
@@ -180,11 +185,6 @@
     {
       "title": "Rythmos",
       "pack": "Max! Pack",
-      "downloads": 10
-    },
-    {
-      "title": "Sampler Arena",
-      "pack": "Sampler Arena",
       "downloads": 10
     },
     {
