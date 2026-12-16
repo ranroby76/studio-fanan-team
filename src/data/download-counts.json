@@ -1,41 +1,41 @@
 {
-  "generated_at": "2026-12-15T01:01:35.285Z",
-  "total_downloads": 7905,
+  "generated_at": "2026-12-16T01:01:32.223Z",
+  "total_downloads": 7972,
   "plugins": [
     {
       "title": "Grex Ballada",
       "pack": "Free Pack",
-      "downloads": 2933
+      "downloads": 2941
     },
     {
       "title": "Domina",
       "pack": "Free Pack",
-      "downloads": 2092
+      "downloads": 2094
     },
     {
       "title": "Fanan Asio Driver",
       "pack": "Fanan Asio Driver",
-      "downloads": 325
+      "downloads": 327
     },
     {
       "title": "Saxophia gen3",
       "pack": "Free Pack",
-      "downloads": 209
+      "downloads": 211
     },
     {
       "title": "Zodiak",
       "pack": "Free Pack",
-      "downloads": 195
+      "downloads": 197
     },
     {
       "title": "Kitton 3",
       "pack": "Free Pack",
-      "downloads": 156
+      "downloads": 157
     },
     {
       "title": "Blue Lue",
       "pack": "Free Pack",
-      "downloads": 150
+      "downloads": 152
     },
     {
       "title": "Solina2k",
@@ -60,12 +60,12 @@
     {
       "title": "Bella",
       "pack": "Free Pack",
-      "downloads": 90
+      "downloads": 91
     },
     {
       "title": "Grex",
       "pack": "Grex",
-      "downloads": 87
+      "downloads": 88
     },
     {
       "title": "Tropicana Fun",
@@ -80,17 +80,17 @@
     {
       "title": "RandRobin",
       "pack": "Free Pack",
-      "downloads": 76
+      "downloads": 78
     },
     {
       "title": "Spacelifter 4",
       "pack": "Free Pack",
-      "downloads": 72
+      "downloads": 73
     },
     {
       "title": "Quentin",
       "pack": "Free Pack",
-      "downloads": 71
+      "downloads": 72
     },
     {
       "title": "Midmid",
@@ -98,14 +98,14 @@
       "downloads": 70
     },
     {
-      "title": "Monica 3",
+      "title": "999 gen2",
       "pack": "Free Pack",
       "downloads": 65
     },
     {
-      "title": "999 gen2",
+      "title": "Monica 3",
       "pack": "Free Pack",
-      "downloads": 64
+      "downloads": 65
     },
     {
       "title": "Mini Ringo",
@@ -125,22 +125,22 @@
     {
       "title": "Rebellion",
       "pack": "Free Pack",
-      "downloads": 48
+      "downloads": 49
     },
     {
       "title": "Tomahawk Sampler Library",
       "pack": "Sonify",
-      "downloads": 43
+      "downloads": 44
     },
     {
       "title": "Callisto",
       "pack": "Max! Pack",
-      "downloads": 36
+      "downloads": 38
     },
     {
       "title": "Sonify (Windows)",
       "pack": "Sonify",
-      "downloads": 36
+      "downloads": 38
     },
     {
       "title": "Ymer",
@@ -163,19 +163,39 @@
       "downloads": 22
     },
     {
+      "title": "Sultana 2",
+      "pack": "Max! Pack",
+      "downloads": 15
+    },
+    {
+      "title": "Ziggy",
+      "pack": "Max! Pack",
+      "downloads": 14
+    },
+    {
+      "title": "Rythmos",
+      "pack": "Max! Pack",
+      "downloads": 12
+    },
+    {
       "title": "Sampler Arena",
       "pack": "Sampler Arena",
       "downloads": 12
     },
     {
-      "title": "Sultana 2",
+      "title": "Concordia",
       "pack": "Max! Pack",
-      "downloads": 12
+      "downloads": 11
     },
     {
-      "title": "Ziggy",
+      "title": "Arpomaniac",
       "pack": "Max! Pack",
-      "downloads": 12
+      "downloads": 10
+    },
+    {
+      "title": "Colosseum VSTi",
+      "pack": "Colosseum",
+      "downloads": 10
     },
     {
       "title": "Playlisted 2",
@@ -183,27 +203,22 @@
       "downloads": 10
     },
     {
-      "title": "Rythmos",
+      "title": "Randomidi",
       "pack": "Max! Pack",
-      "downloads": 10
+      "downloads": 8
     },
     {
-      "title": "Colosseum VSTi",
-      "pack": "Colosseum",
-      "downloads": 9
-    },
-    {
-      "title": "Concordia",
-      "pack": "Max! Pack",
-      "downloads": 9
-    },
-    {
-      "title": "Arpomaniac",
+      "title": "AnyImage",
       "pack": "Max! Pack",
       "downloads": 7
     },
     {
-      "title": "Randomidi",
+      "title": "Kitton Stylist",
+      "pack": "Max! Pack",
+      "downloads": 7
+    },
+    {
+      "title": "Midiverus",
       "pack": "Max! Pack",
       "downloads": 7
     },
@@ -213,7 +228,17 @@
       "downloads": 7
     },
     {
-      "title": "Kitton Stylist",
+      "title": "Tropicana",
+      "pack": "Max! Pack",
+      "downloads": 7
+    },
+    {
+      "title": "Yogi",
+      "pack": "Max! Pack",
+      "downloads": 7
+    },
+    {
+      "title": "Gala Duo",
       "pack": "Max! Pack",
       "downloads": 6
     },
@@ -223,22 +248,22 @@
       "downloads": 6
     },
     {
-      "title": "Yogi",
+      "title": "Ringo",
       "pack": "Max! Pack",
       "downloads": 6
     },
     {
-      "title": "AnyImage",
+      "title": "ScandiSoul 2",
+      "pack": "Max! Pack",
+      "downloads": 6
+    },
+    {
+      "title": "Gala XL",
       "pack": "Max! Pack",
       "downloads": 5
     },
     {
-      "title": "Gala Duo",
-      "pack": "Max! Pack",
-      "downloads": 5
-    },
-    {
-      "title": "Ringo",
+      "title": "Midimotor",
       "pack": "Max! Pack",
       "downloads": 5
     },
@@ -248,32 +273,22 @@
       "downloads": 5
     },
     {
-      "title": "Tropicana",
+      "title": "Zoe 2",
       "pack": "Max! Pack",
       "downloads": 5
     },
     {
-      "title": "Gala XL",
+      "title": "Playlisted",
       "pack": "Max! Pack",
       "downloads": 4
     },
     {
-      "title": "Midimotor",
+      "title": "Yowlseq 2",
       "pack": "Max! Pack",
       "downloads": 4
     },
     {
-      "title": "ScandiSoul 2",
-      "pack": "Max! Pack",
-      "downloads": 4
-    },
-    {
-      "title": "Zoe 2",
-      "pack": "Max! Pack",
-      "downloads": 4
-    },
-    {
-      "title": "Midiverus",
+      "title": "Brunetta",
       "pack": "Max! Pack",
       "downloads": 3
     },
@@ -281,21 +296,6 @@
       "title": "Truculentus",
       "pack": "Mad MIDI Machines",
       "downloads": 3
-    },
-    {
-      "title": "Yowlseq 2",
-      "pack": "Max! Pack",
-      "downloads": 3
-    },
-    {
-      "title": "Brunetta",
-      "pack": "Max! Pack",
-      "downloads": 2
-    },
-    {
-      "title": "Playlisted",
-      "pack": "Max! Pack",
-      "downloads": 2
     },
     {
       "title": "Sonify (macOS (Intel))",
