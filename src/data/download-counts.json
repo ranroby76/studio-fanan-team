@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-17T01:04:15.810Z",
-  "total_downloads": 7981,
+  "generated_at": "2026-12-18T01:02:58.113Z",
+  "total_downloads": 7995,
   "plugins": [
     {
       "title": "Grex Ballada",
       "pack": "Free Pack",
-      "downloads": 2943
+      "downloads": 2950
     },
     {
       "title": "Domina",
@@ -15,12 +15,12 @@
     {
       "title": "Fanan Asio Driver",
       "pack": "Fanan Asio Driver",
-      "downloads": 327
+      "downloads": 328
     },
     {
       "title": "Saxophia gen3",
       "pack": "Free Pack",
-      "downloads": 212
+      "downloads": 214
     },
     {
       "title": "Zodiak",
@@ -30,7 +30,7 @@
     {
       "title": "Kitton 3",
       "pack": "Free Pack",
-      "downloads": 158
+      "downloads": 159
     },
     {
       "title": "Blue Lue",
@@ -48,13 +48,13 @@
       "downloads": 131
     },
     {
-      "title": "Betelgeuse",
-      "pack": "Mad MIDI Machines",
-      "downloads": 104
-    },
-    {
       "title": "Gala SE ​",
       "pack": "Free Pack",
+      "downloads": 105
+    },
+    {
+      "title": "Betelgeuse",
+      "pack": "Mad MIDI Machines",
       "downloads": 104
     },
     {
@@ -73,14 +73,14 @@
       "downloads": 85
     },
     {
-      "title": "ScandiClavia 2",
+      "title": "RandRobin",
       "pack": "Free Pack",
       "downloads": 80
     },
     {
-      "title": "RandRobin",
+      "title": "ScandiClavia 2",
       "pack": "Free Pack",
-      "downloads": 78
+      "downloads": 80
     },
     {
       "title": "Spacelifter 4",
