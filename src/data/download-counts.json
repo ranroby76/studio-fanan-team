@@ -1,26 +1,26 @@
 {
-  "generated_at": "2026-12-20T01:04:14.471Z",
-  "total_downloads": 8027,
+  "generated_at": "2026-12-21T01:04:51.174Z",
+  "total_downloads": 8053,
   "plugins": [
     {
       "title": "Grex Ballada",
       "pack": "Free Pack",
-      "downloads": 2967
+      "downloads": 2975
     },
     {
       "title": "Domina",
       "pack": "Free Pack",
-      "downloads": 2096
+      "downloads": 2100
     },
     {
       "title": "Fanan Asio Driver",
       "pack": "Fanan Asio Driver",
-      "downloads": 331
+      "downloads": 332
     },
     {
       "title": "Saxophia gen3",
       "pack": "Free Pack",
-      "downloads": 217
+      "downloads": 218
     },
     {
       "title": "Zodiak",
@@ -30,17 +30,17 @@
     {
       "title": "Kitton 3",
       "pack": "Free Pack",
-      "downloads": 160
+      "downloads": 161
     },
     {
       "title": "Blue Lue",
       "pack": "Free Pack",
-      "downloads": 152
+      "downloads": 153
     },
     {
       "title": "Solina2k",
       "pack": "Free Pack",
-      "downloads": 137
+      "downloads": 138
     },
     {
       "title": "Villain",
@@ -55,7 +55,7 @@
     {
       "title": "Betelgeuse",
       "pack": "Mad MIDI Machines",
-      "downloads": 104
+      "downloads": 106
     },
     {
       "title": "Bella",
@@ -65,7 +65,7 @@
     {
       "title": "Grex",
       "pack": "Grex",
-      "downloads": 89
+      "downloads": 91
     },
     {
       "title": "Tropicana Fun",
@@ -110,12 +110,12 @@
     {
       "title": "Mini Ringo",
       "pack": "Free Pack",
-      "downloads": 61
+      "downloads": 62
     },
     {
       "title": "Bonnie",
       "pack": "Free Pack",
-      "downloads": 58
+      "downloads": 59
     },
     {
       "title": "Djup",
@@ -130,7 +130,7 @@
     {
       "title": "Tomahawk Sampler Library",
       "pack": "Sonify",
-      "downloads": 45
+      "downloads": 46
     },
     {
       "title": "Callisto",
@@ -145,7 +145,7 @@
     {
       "title": "Ymer",
       "pack": "Free Pack",
-      "downloads": 35
+      "downloads": 36
     },
     {
       "title": "Bjorn",
@@ -208,6 +208,11 @@
       "downloads": 8
     },
     {
+      "title": "Sonify (Linux)",
+      "pack": "Sonify",
+      "downloads": 8
+    },
+    {
       "title": "AnyImage",
       "pack": "Max! Pack",
       "downloads": 7
@@ -220,11 +225,6 @@
     {
       "title": "Midiverus",
       "pack": "Max! Pack",
-      "downloads": 7
-    },
-    {
-      "title": "Sonify (Linux)",
-      "pack": "Sonify",
       "downloads": 7
     },
     {
