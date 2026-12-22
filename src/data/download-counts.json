@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-21T01:04:51.174Z",
-  "total_downloads": 8053,
+  "generated_at": "2026-12-22T01:04:11.906Z",
+  "total_downloads": 8079,
   "plugins": [
     {
       "title": "Grex Ballada",
       "pack": "Free Pack",
-      "downloads": 2975
+      "downloads": 2988
     },
     {
       "title": "Domina",
       "pack": "Free Pack",
-      "downloads": 2100
+      "downloads": 2101
     },
     {
       "title": "Fanan Asio Driver",
@@ -20,12 +20,12 @@
     {
       "title": "Saxophia gen3",
       "pack": "Free Pack",
-      "downloads": 218
+      "downloads": 220
     },
     {
       "title": "Zodiak",
       "pack": "Free Pack",
-      "downloads": 199
+      "downloads": 200
     },
     {
       "title": "Kitton 3",
@@ -40,7 +40,7 @@
     {
       "title": "Solina2k",
       "pack": "Free Pack",
-      "downloads": 138
+      "downloads": 139
     },
     {
       "title": "Villain",
@@ -48,14 +48,14 @@
       "downloads": 132
     },
     {
-      "title": "Gala SE ​",
-      "pack": "Free Pack",
-      "downloads": 107
-    },
-    {
       "title": "Betelgeuse",
       "pack": "Mad MIDI Machines",
-      "downloads": 106
+      "downloads": 108
+    },
+    {
+      "title": "Gala SE ​",
+      "pack": "Free Pack",
+      "downloads": 108
     },
     {
       "title": "Bella",
@@ -95,7 +95,7 @@
     {
       "title": "Midmid",
       "pack": "Free Pack",
-      "downloads": 70
+      "downloads": 71
     },
     {
       "title": "999 gen2",
@@ -160,7 +160,7 @@
     {
       "title": "AnyText",
       "pack": "Free Pack",
-      "downloads": 22
+      "downloads": 23
     },
     {
       "title": "Sultana 2",
@@ -201,6 +201,11 @@
       "title": "Playlisted 2",
       "pack": "Mad MIDI Machines",
       "downloads": 10
+    },
+    {
+      "title": "Gala XL",
+      "pack": "Max! Pack",
+      "downloads": 8
     },
     {
       "title": "Randomidi",
@@ -256,11 +261,6 @@
       "title": "ScandiSoul 2",
       "pack": "Max! Pack",
       "downloads": 6
-    },
-    {
-      "title": "Gala XL",
-      "pack": "Max! Pack",
-      "downloads": 5
     },
     {
       "title": "Midimotor",
