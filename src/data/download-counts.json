@@ -1,131 +1,131 @@
 {
-  "generated_at": "2026-12-31T01:02:43.530Z",
-  "total_downloads": 8167,
+  "generated_at": "2027-01-01T01:04:16.750Z",
+  "total_downloads": 8216,
   "plugins": [
     {
       "title": "Grex Ballada",
       "pack": "Free Pack",
-      "downloads": 3020
+      "downloads": 3029
     },
     {
       "title": "Domina",
       "pack": "Free Pack",
-      "downloads": 2112
+      "downloads": 2115
     },
     {
       "title": "Fanan Asio Driver",
       "pack": "Fanan Asio Driver",
-      "downloads": 338
+      "downloads": 339
     },
     {
       "title": "Saxophia gen3",
       "pack": "Free Pack",
-      "downloads": 225
+      "downloads": 228
     },
     {
       "title": "Zodiak",
       "pack": "Free Pack",
-      "downloads": 205
+      "downloads": 207
     },
     {
       "title": "Kitton 3",
       "pack": "Free Pack",
-      "downloads": 165
+      "downloads": 166
     },
     {
       "title": "Blue Lue",
       "pack": "Free Pack",
-      "downloads": 153
+      "downloads": 156
     },
     {
       "title": "Solina2k",
       "pack": "Free Pack",
-      "downloads": 143
+      "downloads": 145
     },
     {
       "title": "Villain",
       "pack": "Free Pack",
-      "downloads": 134
+      "downloads": 138
     },
     {
       "title": "Betelgeuse",
       "pack": "Mad MIDI Machines",
-      "downloads": 108
+      "downloads": 109
     },
     {
       "title": "Gala SE ​",
       "pack": "Free Pack",
-      "downloads": 108
+      "downloads": 109
     },
     {
       "title": "Bella",
       "pack": "Free Pack",
-      "downloads": 94
+      "downloads": 95
     },
     {
       "title": "Grex",
       "pack": "Grex",
-      "downloads": 92
+      "downloads": 94
     },
     {
       "title": "Tropicana Fun",
       "pack": "Free Pack",
-      "downloads": 87
+      "downloads": 88
     },
     {
       "title": "RandRobin",
       "pack": "Free Pack",
-      "downloads": 81
+      "downloads": 82
     },
     {
       "title": "ScandiClavia 2",
       "pack": "Free Pack",
-      "downloads": 81
+      "downloads": 82
     },
     {
       "title": "Quentin",
+      "pack": "Free Pack",
+      "downloads": 75
+    },
+    {
+      "title": "Midmid",
       "pack": "Free Pack",
       "downloads": 74
     },
     {
       "title": "Spacelifter 4",
       "pack": "Free Pack",
-      "downloads": 73
-    },
-    {
-      "title": "Midmid",
-      "pack": "Free Pack",
-      "downloads": 72
+      "downloads": 74
     },
     {
       "title": "Monica 3",
       "pack": "Free Pack",
-      "downloads": 67
+      "downloads": 68
     },
     {
       "title": "999 gen2",
       "pack": "Free Pack",
-      "downloads": 66
+      "downloads": 67
     },
     {
       "title": "Mini Ringo",
       "pack": "Free Pack",
-      "downloads": 62
+      "downloads": 63
     },
     {
       "title": "Bonnie",
       "pack": "Free Pack",
-      "downloads": 59
+      "downloads": 60
     },
     {
       "title": "Djup",
       "pack": "Free Pack",
-      "downloads": 52
+      "downloads": 53
     },
     {
       "title": "Rebellion",
       "pack": "Free Pack",
-      "downloads": 50
+      "downloads": 51
     },
     {
       "title": "Tomahawk Sampler Library",
@@ -145,12 +145,12 @@
     {
       "title": "Ymer",
       "pack": "Free Pack",
-      "downloads": 36
+      "downloads": 37
     },
     {
       "title": "Bjorn",
       "pack": "Free Pack",
-      "downloads": 28
+      "downloads": 29
     },
     {
       "title": "Colosseum",
@@ -160,7 +160,7 @@
     {
       "title": "AnyText",
       "pack": "Free Pack",
-      "downloads": 23
+      "downloads": 24
     },
     {
       "title": "Sultana 2",
@@ -303,6 +303,11 @@
       "downloads": 1
     },
     {
+      "title": "Jay",
+      "pack": "Sampler Arena",
+      "downloads": 0
+    },
+    {
       "title": "Midisquid",
       "pack": "Max! Pack",
       "downloads": 0
@@ -315,6 +320,11 @@
     {
       "title": "Spacelifter 3",
       "pack": "Free Pack",
+      "downloads": 0
+    },
+    {
+      "title": "Strum Lab",
+      "pack": "Mad MIDI Machines",
       "downloads": 0
     }
   ]
