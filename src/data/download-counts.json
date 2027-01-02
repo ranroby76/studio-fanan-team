@@ -1,11 +1,11 @@
 {
-  "generated_at": "2027-01-01T01:04:16.750Z",
-  "total_downloads": 8216,
+  "generated_at": "2027-01-02T01:04:16.270Z",
+  "total_downloads": 8227,
   "plugins": [
     {
       "title": "Grex Ballada",
       "pack": "Free Pack",
-      "downloads": 3029
+      "downloads": 3031
     },
     {
       "title": "Domina",
@@ -15,7 +15,7 @@
     {
       "title": "Fanan Asio Driver",
       "pack": "Fanan Asio Driver",
-      "downloads": 339
+      "downloads": 340
     },
     {
       "title": "Saxophia gen3",
@@ -35,12 +35,12 @@
     {
       "title": "Blue Lue",
       "pack": "Free Pack",
-      "downloads": 156
+      "downloads": 157
     },
     {
       "title": "Solina2k",
       "pack": "Free Pack",
-      "downloads": 145
+      "downloads": 146
     },
     {
       "title": "Villain",
@@ -50,7 +50,7 @@
     {
       "title": "Betelgeuse",
       "pack": "Mad MIDI Machines",
-      "downloads": 109
+      "downloads": 111
     },
     {
       "title": "Gala SE ​",
@@ -130,17 +130,17 @@
     {
       "title": "Tomahawk Sampler Library",
       "pack": "Sonify",
-      "downloads": 46
+      "downloads": 47
+    },
+    {
+      "title": "Sonify (Windows)",
+      "pack": "Sonify",
+      "downloads": 41
     },
     {
       "title": "Callisto",
       "pack": "Max! Pack",
       "downloads": 40
-    },
-    {
-      "title": "Sonify (Windows)",
-      "pack": "Sonify",
-      "downloads": 39
     },
     {
       "title": "Ymer",
@@ -303,6 +303,11 @@
       "downloads": 1
     },
     {
+      "title": "Strum Lab",
+      "pack": "Mad MIDI Machines",
+      "downloads": 1
+    },
+    {
       "title": "Jay",
       "pack": "Sampler Arena",
       "downloads": 0
@@ -313,6 +318,11 @@
       "downloads": 0
     },
     {
+      "title": "Palladium",
+      "pack": "Free Pack",
+      "downloads": 0
+    },
+    {
       "title": "Randomidi free",
       "pack": "Free Pack",
       "downloads": 0
@@ -320,11 +330,6 @@
     {
       "title": "Spacelifter 3",
       "pack": "Free Pack",
-      "downloads": 0
-    },
-    {
-      "title": "Strum Lab",
-      "pack": "Mad MIDI Machines",
       "downloads": 0
     }
   ]
